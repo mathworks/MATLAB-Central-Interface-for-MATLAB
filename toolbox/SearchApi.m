@@ -47,7 +47,7 @@ end
 
  % Custom validation function for scope
  function mustBeMemberOfValidScopes(scope)
-    validScopes = ["matlab-answers", "file-exchange", "cody", "blogs", "community-contests", "community-highlights"];
+    validScopes = ["matlab-answers", "file-exchange", "cody", "blogs", "community-contests", "community-highlights", "discussions"];
     scopeArr = strtrim(split(scope,","));
     if ~all(ismember(scopeArr,validScopes))
         errID = 'Scope:notSupported'; 

@@ -22,6 +22,8 @@ function items = itemFactory(itemArray)
                 switch item.scope
                     case 'community-highlights'
                         items(iItem) = CommunityHighlight(item);
+                    case 'discussions'
+                        items(iItem) = Discussion(item);
                     otherwise
                         items(iItem) = CommunityContest(item);
                 end

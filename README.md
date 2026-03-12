@@ -43,7 +43,7 @@ Class | Method | HTTP request | Description
 
 The Search collection offers a single method called `search` which offers a powerful way to programmatically search MATLAB Central. 
 
-If you are looking to  get data from  different MATLAB Central areas like MATLAB Answers, File Exchange, Cody, Community Highlights, Community Contests and Blogs with a single call, this would be the function to use. The function also supports many optional parameters that allow you to further filter the data returned, including limiting the scope to specific MATLAB Central areas.
+If you are looking to  get data from  different MATLAB Central areas like MATLAB Answers, File Exchange, Cody, Community Highlights, Community Contests, Blogs, and Discussions with a single call, this would be the function to use. The function also supports many optional parameters that allow you to further filter the data returned, including limiting the scope to specific MATLAB Central areas.
 
 [Search]:toolbox/docs/SearchApi.md
 

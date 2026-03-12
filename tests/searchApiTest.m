@@ -54,6 +54,9 @@ classdef searchApiTest < matlab.unittest.TestCase
 
             searchResults = SearchApi.search(scope="community-contests");
             verifyClass(testCase,searchResults.items,"CommunityContest","Expected scope=community-contests to be a CommunityContest")
+
+            searchResults = SearchApi.search(scope="discussions");
+            verifyClass(testCase,searchResults.items,"Discussion","Expected scope=discussions to be a Discussion")
         end
 
         function ErrorTest(testCase)
